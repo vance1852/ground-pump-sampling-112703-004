@@ -1,0 +1,35 @@
+{
+  "rack": {
+    "boards": {
+      "main": {
+        "max_rate": 4000,
+        "inputs": [
+          "I0",
+          "I1",
+          "I2"
+        ]
+      },
+      "spare": {
+        "max_rate": 2800,
+        "inputs": [
+          "I3",
+          "I4"
+        ]
+      }
+    },
+    "rates": [
+      200,
+      800,
+      1200,
+      2000,
+      2400
+    ],
+    "quiet_ms": 25
+  },
+  "rig": {
+    "kind": "trigger"
+  },
+  "desk": {
+    "kind": "engineering"
+  }
+}

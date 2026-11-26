@@ -1,0 +1,45 @@
+{
+  "inputs": {
+    "I0": [
+      "reference"
+    ],
+    "I1": [
+      "current"
+    ],
+    "I2": [
+      "vibration"
+    ],
+    "I3": [
+      "current",
+      "vibration"
+    ],
+    "I4": [
+      "reference"
+    ]
+  },
+  "observations": {
+    "baseline": {
+      "channels": {
+        "reference": 200
+      },
+      "continuous": true
+    },
+    "switch": {
+      "channels": {
+        "current": 2400
+      },
+      "lead_ms": 20,
+      "tail_ms": 60,
+      "range": "20A"
+    },
+    "oscillation": {
+      "channels": {
+        "vibration": 2000,
+        "current": 1200
+      },
+      "lead_ms": 10,
+      "tail_ms": 60,
+      "range": "wide"
+    }
+  }
+}

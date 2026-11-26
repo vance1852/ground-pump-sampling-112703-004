@@ -46,3 +46,4 @@ def material_contract(self, rows):
     self.assertGreater(rows[6]["at"] + quiet, rows[5]["at"])
     self.assertEqual(rows[9]["input"], rows[10]["input"])
     self.assertNotEqual(rows[0]["cycle"], rows[1]["cycle"])
+    self.assertEqual(len(rows[8]["values"]), rows[8]["last"] - rows[8]["first"] + 1)

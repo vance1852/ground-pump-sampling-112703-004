@@ -10,11 +10,13 @@
       "vibration"
     ],
     "I3": [
-      "current",
       "vibration"
     ],
     "I4": [
       "reference"
+    ],
+    "I5": [
+      "current"
     ]
   },
   "observations": {

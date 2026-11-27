@@ -1,0 +1,18 @@
+{
+  "wiring": {
+    "reference": "I0",
+    "current": ["I1", "I5"],
+    "vibration": "I3"
+  },
+  "observations": ["baseline", "switch", "oscillation"],
+  "windows": {
+    "baseline": [0, 800],
+    "switch": [380, 460],
+    "oscillation": [390, 470]
+  },
+  "continuity": ["baseline"],
+  "triggers": {
+    "switch": 400,
+    "oscillation": 400
+  }
+}
